@@ -1,6 +1,6 @@
 ## What is this HC50 
 
-HC50 is a ysws idea that if u code 50hrs u can fly to harvard and show case your project in cs50 fair and also can get a chance to meet the professor David J. Malan.
+HC50 is a ysws idea that if u code 50hrs u can fly to harvard and show case your project in cs50 fair and also can get a chance to meet the professor David J. Malan, Also u can win a laptop and many more prizes from shop if u cant go harvard univetrsity. so repv and stay tuned for more updates in slack channel.
 
 ---
 
