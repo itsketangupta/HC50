@@ -147,6 +147,7 @@ a {
     padding: 2px 6px;
     border-radius: 4px;
 }
+
 .learn_cs50 p span {
     font-family: "Finger Paint", sans-serif;
     background-color: #FDBE50;
@@ -179,10 +180,71 @@ a {
     font-size: 16px;
     color: #624B43;
 }
+
 .learn_cs50 {
     rotate: -4.34deg;
     padding: 20px 20px;
     width: 748px;
     height: 190px;
     background-color: #9C7E71;
+    display: none;
+}
+
+@media (max-width: 1032px) {
+
+    .what_do_i_do_section_left img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 743px) {
+    .what_do_i_do_section_left {
+        display: none;
+    }
+
+    .what_do_i_do_section_left img {
+        display: none;
+    }
+
+    .what_do_i_do_section_right {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .tag {
+        left: 50%;
+    }
+}
+
+@media (max-width: 579px) {
+    .tag {
+        left: 20%;
+    }
+}
+
+@media (max-width: 962px) {
+    .hero_section_txt {
+        font-size: 10px;
+    }
+
+    .logo img {
+        width: 100px !important;
+    }
+
+    .rspv {
+        padding: 4px 60px;
+    }
+
+    .rspv a button {
+        padding: 5px 20px;
+    }
+}
+
+
+@media (max-width: 1064px) {
+    .tag {
+        padding: 5px 10px;
+        font-size: 23.22px;
+    }
 }
