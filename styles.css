@@ -120,6 +120,7 @@ a {
 }
 
 .what_do_i_do_section {
+    position: relative;
     height: 344px;
     width: 100%;
     background-color: #7C574A;
@@ -132,4 +133,56 @@ a {
 
 .what_do_i_do_section_right {
     width: 50%;
+    margin: auto 0;
+}
+
+.what_do_i_do_section_right p {
+    font-family: "Finger Paint", sans-serif;
+    color: #FFE9D9;
+}
+
+.what_do_i_do_section_right p span {
+    font-family: "Finger Paint", sans-serif;
+    background-color: #D94B45;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.learn_cs50 p span {
+    font-family: "Finger Paint", sans-serif;
+    background-color: #FDBE50;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.tag {
+    font-family: "Finger Paint", sans-serif;
+    rotate: 4.33deg;
+    position: absolute;
+    bottom: -30px;
+    left: 60%;
+    background-color: #9C7E71;
+    padding: 10px 20px;
+    font-size: 33.22px;
+    color: #fff;
+}
+
+.start_here_header {
+    margin: 40px;
+    display: flex;
+    font-size: 38px;
+    font-weight: 600;
+    color: #392622;
+}
+
+.learn_cs50 p {
+    font-family: "Finger Paint", sans-serif;
+    font-size: 16px;
+    color: #624B43;
+}
+.learn_cs50 {
+    rotate: -4.34deg;
+    padding: 20px 20px;
+    width: 748px;
+    height: 190px;
+    background-color: #9C7E71;
 }
