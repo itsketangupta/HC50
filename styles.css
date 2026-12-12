@@ -65,16 +65,15 @@ a {
     position: absolute;
     left: 50%;
     background-color: #fff;
-    padding: 8px 90px;
-    border: 2px solid #c1a184;
+    padding: 7px 90px;
     transform: translate(-50%, -50%);
     cursor: url('assets/cursor-pointer.png'), pointer;
 }
 
 .rspv a button {
-    background-color: #E0D7C9;
+    background-color: #9A7B72;
     border: none;
-    color: #c1a184;
+    color: #fff;
     padding: 10px 30px;
     border-radius: 5px;
     cursor: url('assets/cursor-pointer.png'), pointer;
