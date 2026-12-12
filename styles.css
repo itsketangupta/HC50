@@ -39,7 +39,8 @@ body {
 }
 
 .hero_section_txt h1 span {
-    color: #E0D7C9;
+    color: #F7D46C;
+    text-decoration: underline;
 }
 
 .hero_section_txt h1 {
@@ -47,17 +48,11 @@ body {
 }
 
 .hero_section_txt {
+    margin: 0 auto;
     margin-top: 10px;
     text-align: center;
-}
-
-footer {
-    display: flex;
-    position: absolute;
-    bottom: 0;
-    color: #c1a184;
-    left: 0;
-    padding: 20px;
+    width: 80%;
+    margin-bottom: 40px;
 }
 
 a {
@@ -68,11 +63,10 @@ a {
 
 .rspv {
     position: absolute;
+    left: 50%;
     background-color: #fff;
     padding: 8px 90px;
     border: 2px solid #c1a184;
-    top: 50%;
-    left: 50%;
     transform: translate(-50%, -50%);
     cursor: url('assets/cursor-pointer.png'), pointer;
 }
@@ -84,7 +78,7 @@ a {
     padding: 10px 30px;
     border-radius: 5px;
     cursor: url('assets/cursor-pointer.png'), pointer;
-    cursor: pointer;
+    margin: 0 auto;
 }
 
 @media (max-width: 652px) {
