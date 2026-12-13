@@ -206,7 +206,11 @@ a {
 @media (max-width: 935px) {
 
     .what_do_i_do_section_left {
-        max-height: 232px;
+        max-height: 260px;
+    }
+
+    .what_do_i_do_section {
+        min-height: 164px;
     }
 
     .what_do_i_do_section_left img {
@@ -223,5 +227,62 @@ a {
 
     .tag {
         font-size: 15px;
+    }
+}
+
+@media (max-width: 504px) {
+    .what_do_i_do_section {
+        width: 90% !important;
+        min-height: 219px !important;
+    }
+}
+
+@media (max-width: 529px) {
+    .hero_section .logo img {
+        width: 80px !important;
+    }
+
+    .hero_section_txt h1 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 696px) {
+    .what_do_i_do_section {
+        flex-direction: column;
+        margin: 0 auto;
+        width: 90% !important;
+        min-height: 219px !important;
+    }
+
+    .what_do_i_do_section_left img,
+    .what_do_i_do_section_left {
+        display: none;
+    }
+
+    .what_do_i_do_section_right {
+        width: 100%;
+    }
+
+    .what_do_i_do_section_right h1 {
+        font-size: 20px;
+    }
+
+    .what_do_i_do_section_right p {
+        font-size: 10px;
+    }
+
+    .tag {
+        font-size: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 476px) {
+    .tag {
+        font-size: 10px;
+        left: 70%;
+        transform: translateX(-30%);
     }
 }
