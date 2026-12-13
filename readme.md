@@ -28,14 +28,6 @@ Or, if you are using VS Code:
 
 ---
 
-## things used in this project are:
-
-* Hero section
-* logo 
-* Rspv button 
-* footer
-
-
 ## What I learned
 
 as per this project nothing new i learned.
@@ -44,8 +36,8 @@ as per this project nothing new i learned.
 
 ## Language used
 
-* CSS 50.6%
-* HTML 49.4%
+* CSS 67.3%
+* HTML 32.7%
 
 ---
 ## Preview
