@@ -148,7 +148,7 @@ a {
     border-radius: 4px;
 }
 
-.learn_cs50 p span {
+.start_here_cards p span {
     font-family: "Finger Paint", sans-serif;
     background-color: #FDBE50;
     padding: 2px 6px;
@@ -167,6 +167,10 @@ a {
     color: #fff;
 }
 
+.start_here {
+    position: relative;
+}
+
 .start_here_header {
     margin: 40px;
     display: flex;
@@ -175,7 +179,7 @@ a {
     color: #392622;
 }
 
-.learn_cs50 p {
+.start_here_cards p {
     font-family: "Finger Paint", sans-serif;
     font-size: 16px;
     color: #624B43;
@@ -183,11 +187,30 @@ a {
 
 .learn_cs50 {
     rotate: -4.34deg;
+    position: absolute;
+    right: 0;
+}
+
+.earn_rewards {
+    rotate: -4.34deg;
+    position: absolute;
+    right: 0;
+    top: 400px;
+}
+
+.build_at_your_pace {
+    rotate: 3.2deg;
+    top: 200px;
+    position: absolute;
+    left: 0;
+}
+
+.start_here_cards {
     padding: 20px 20px;
     width: 748px;
     height: 190px;
     background-color: #9C7E71;
-    display: none;
+    transform: scale(0.7);
 }
 
 @media (max-width: 1032px) {
